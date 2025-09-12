@@ -1,0 +1,190 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 47.4% 11.2%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom animations */
+@layer utilities {
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-in-out;
+  }
+  
+  .animate-slide-in {
+    animation: slide-in 0.3s ease-out;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s infinite;
+  }
+}
+
+/* Guild-themed gradients - Red to Purple spectrum */
+.guild-gryvenmoor {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  color: #fef2f2;
+}
+
+.guild-humberpuff {
+  background: linear-gradient(135deg, #e11d48 0%, #be185d 100%);
+  color: #fdf2f8;
+}
+
+.guild-slythermere {
+  background: linear-gradient(135deg, #c026d3 0%, #a21caf 100%);
+  color: #fdf4ff;
+}
+
+.guild-ravencourt {
+  background: linear-gradient(135deg, #9333ea 0%, #7c3aed 100%);
+  color: #f3e8ff;
+}
+
+/* High-contrast guild themed colors */
+.guild-crimson {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  color: #fef2f2;
+}
+
+.guild-rose {
+  background: linear-gradient(135deg, #e11d48 0%, #be185d 100%);
+  color: #fdf2f8;
+}
+
+.guild-magenta {
+  background: linear-gradient(135deg, #c026d3 0%, #a21caf 100%);
+  color: #fdf4ff;
+}
+
+.guild-violet {
+  background: linear-gradient(135deg, #9333ea 0%, #7c3aed 100%);
+  color: #f3e8ff;
+}
+
+/* Enhanced readability utilities - Red/Purple theme */
+.text-high-contrast {
+  color: #fdf2f8;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.text-medium-contrast {
+  color: #f3e8ff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.bg-readable-dark {
+  background-color: rgba(76, 5, 25, 0.95);
+  backdrop-filter: blur(8px);
+}
+
+.bg-readable-accent {
+  background: linear-gradient(135deg, rgba(153, 27, 27, 0.9) 0%, rgba(190, 24, 93, 0.9) 100%);
+  backdrop-filter: blur(8px);
+}
+
+/* SUNFLOWER•SEEDS themed elements */
+.sunflower-glow {
+  box-shadow: 0 0 20px rgba(251, 191, 36, 0.4);
+}
+
+.guild-contract-active {
+  border: 2px solid #fbbf24;
+  box-shadow: 0 0 15px rgba(251, 191, 36, 0.3);
+}
+
+.btc-rewards {
+  background: linear-gradient(135deg, #f7931a 0%, #ff9500 100%);
+  color: #000;
+  font-weight: bold;
+}
+
+/* Aura glow effects */
+.aura-glow {
+  box-shadow: 0 0 20px rgba(239, 104, 32, 0.3);
+}
+
+.aura-glow-strong {
+  box-shadow: 0 0 30px rgba(239, 104, 32, 0.5);
+}
+
+/* Bitcoin-themed styling */
+.bitcoin-gold {
+  color: #f7931a;
+}
+
+.bitcoin-gradient {
+  background: linear-gradient(135deg, #f7931a 0%, #ff9500 100%);
+}
+
+/* Loading spinner */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* OpenType fraction styling */
+.vfrac {
+  font-family: "Inter", system-ui, sans-serif;
+  font-variant-numeric: diagonal-fractions;
+  font-feature-settings: "frac" 1;
+}
+

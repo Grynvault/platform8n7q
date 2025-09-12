@@ -1,0 +1,258 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum HouseType {
+  gryvenmoor
+  humberpuff
+  slythermere
+  ravencourt
+}
+
+enum BadgeType {
+  verified
+  og
+  whale
+  minter
+  trader
+  rare_sat
+  blue_chip
+}
+
+enum EventType {
+  mint
+  buy
+  sell
+  transfer_in
+  transfer_out
+  etch
+  social_share_x
+  social_share_farcaster
+  social_share_nostr
+}
+
+model Wallet {
+  id          String   @id @default(cuid())
+  address     String   @unique
+  network     String   @default("bitcoin")
+  verified    Boolean  @default(false)
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  mage           Mage?
+  runeBalances   RuneBalance[]
+  ordinalHoldings OrdinalHolding[]
+  auraEvents     AuraEvent[]
+  auraSnapshots  AuraSnapshot[]
+  socialLinks    MageSocialLink[]
+
+  @@map("wallets")
+}
+
+model Mage {
+  id             String     @id @default(cuid())
+  walletId       String     @unique @map("wallet_id")
+  handle         String?
+  pfpUrl         String?    @map("pfp_url")
+  house          HouseType?
+  power          Int        @default(0)
+  lastSortedAt   DateTime?  @map("last_sorted_at")
+  createdAt      DateTime   @default(now()) @map("created_at")
+  updatedAt      DateTime   @updatedAt @map("updated_at")
+
+  // Relations
+  wallet      Wallet         @relation(fields: [walletId], references: [id], onDelete: Cascade)
+  badges      MageBadge[]
+  socialLinks MageSocialLink[]
+
+  @@map("mages")
+}
+
+model MageBadge {
+  id       String    @id @default(cuid())
+  mageId   String    @map("mage_id")
+  badge    BadgeType
+  earnedAt DateTime  @default(now()) @map("earned_at")
+
+  // Relations
+  mage Mage @relation(fields: [mageId], references: [id], onDelete: Cascade)
+
+  @@unique([mageId, badge])
+  @@map("mage_badges")
+}
+
+model MageSocialLink {
+  walletId     String   @map("wallet_id")
+  platform     String   // 'x', 'farcaster', 'nostr'
+  userId       String   @map("user_id")
+  username     String
+  linked       Boolean  @default(true)
+  scopes       String[]
+  linkedAt     DateTime @default(now()) @map("linked_at")
+  accessToken  String?  @map("access_token") // Encrypted
+  refreshToken String?  @map("refresh_token") // Encrypted
+  expiresAt    DateTime? @map("expires_at")
+
+  // Relations
+  wallet Wallet @relation(fields: [walletId], references: [id], onDelete: Cascade, map: "social_links_wallet_fkey")
+  mage   Mage   @relation(fields: [walletId], references: [walletId], onDelete: Cascade, map: "social_links_mage_fkey")
+
+  @@id([walletId, platform])
+  @@map("mage_social_links")
+}
+
+model RuneBalance {
+  walletId  String   @map("wallet_id")
+  runeId    String   @map("rune_id")
+  runeName  String   @map("rune_name")
+  balance   Decimal  @db.Decimal(78, 0) // Bitcoin amounts can be very large
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  wallet Wallet @relation(fields: [walletId], references: [id], onDelete: Cascade)
+
+  @@id([walletId, runeId])
+  @@map("rune_balances")
+}
+
+model OrdinalHolding {
+  walletId      String    @map("wallet_id")
+  inscriptionId String    @map("inscription_id")
+  collectionId  String?   @map("collection_id")
+  collectionName String? @map("collection_name")
+  satRarity     String?   @map("sat_rarity")
+  acquiredAt    DateTime? @map("acquired_at")
+  createdAt     DateTime  @default(now()) @map("created_at")
+
+  // Relations
+  wallet Wallet @relation(fields: [walletId], references: [id], onDelete: Cascade)
+
+  @@id([walletId, inscriptionId])
+  @@map("ordinal_holdings")
+}
+
+model AuraEvent {
+  id           BigInt    @id @default(autoincrement())
+  walletId     String    @map("wallet_id")
+  type         EventType
+  amount       Decimal?  @db.Decimal(20, 8)
+  counterparty String?
+  metadata     Json?
+  happenedAt   DateTime  @map("happened_at")
+  createdAt    DateTime  @default(now()) @map("created_at")
+
+  // Relations
+  wallet Wallet @relation(fields: [walletId], references: [id], onDelete: Cascade)
+
+  @@index([walletId, happenedAt])
+  @@index([happenedAt])
+  @@map("aura_events")
+}
+
+model AuraSnapshot {
+  walletId    String   @map("wallet_id")
+  window      String   // '24h', '48h', '7d', '30d', 'all'
+  rawScore    Decimal  @map("raw_score") @db.Decimal(20, 8)
+  scaledScore Int      @map("scaled_score") // 0-10000
+  rank        Int?
+  percentile  Decimal? @db.Decimal(5, 4) // 0.0000-1.0000
+  computedAt  DateTime @map("computed_at")
+
+  // Component scores for transparency
+  rhs Decimal @default(0) @db.Decimal(20, 8) // Runes Holdings Score
+  ras Decimal @default(0) @db.Decimal(20, 8) // Runes Activity Score  
+  ohs Decimal @default(0) @db.Decimal(20, 8) // Ordinal Holdings Score
+  oas Decimal @default(0) @db.Decimal(20, 8) // Ordinal Activity Score
+  age Decimal @default(0) @db.Decimal(20, 8) // Tenure Score
+  ver Decimal @default(0) @db.Decimal(20, 8) // Verification Score
+
+  // Relations
+  wallet Wallet @relation(fields: [walletId], references: [id], onDelete: Cascade)
+
+  @@id([walletId, window])
+  @@index([window, scaledScore])
+  @@index([computedAt])
+  @@map("aura_snapshots")
+}
+
+model HouseRule {
+  id       String    @id @default(cuid())
+  priority Int
+  ruleJson Json      @map("rule_json")
+  house    HouseType
+  enabled  Boolean   @default(true)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@index([priority])
+  @@map("house_rules")
+}
+
+model Config {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("configs")
+}
+
+model SocialScanShard {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  userIds   String[] @map("user_ids")
+  sinceId   String?  @map("since_id")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("social_scan_shards")
+}
+
+model SocialIngestEvent {
+  id                 BigInt   @id @default(autoincrement())
+  walletId           String   @map("wallet_id")
+  platform           String   // 'x', 'farcaster', 'nostr'
+  socialUserId       String   @map("social_user_id")
+  postId             String   @map("post_id") // tweet_id, cast_id, note_id
+  createdAt          DateTime @map("created_at") // post creation time
+  detectedAt         DateTime @default(now()) @map("detected_at")
+  matchedSignals     String[] @map("matched_signals")
+  isRetweet          Boolean  @default(false) @map("is_retweet")
+  isReply            Boolean  @default(false) @map("is_reply")
+  deletedRechecked   Boolean  @default(false) @map("deleted_rechecked")
+  eligible           Boolean  @default(true)
+  excess             Boolean  @default(false) // Over daily limit
+  scoreAwarded       Decimal  @default(0) @map("score_awarded") @db.Decimal(20, 8)
+
+  @@index([walletId, platform, createdAt])
+  @@index([platform, createdAt])
+  @@map("social_ingest_events")
+}
+
+model AdminUser {
+  id        String   @id @default(cuid())
+  username  String   @unique
+  password  String   // Hashed
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("admin_users")
+}
+
+model AuditLog {
+  id        BigInt   @id @default(autoincrement())
+  action    String
+  userId    String?  @map("user_id")
+  metadata  Json?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([createdAt])
+  @@map("audit_logs")
+}

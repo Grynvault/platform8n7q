@@ -1,0 +1,14 @@
+{
+  "name": "platform874-simple-server",
+  "version": "1.0.0",
+  "description": "Simple mock server for Platform 8 & 7/4",
+  "main": "simple-server.js",
+  "scripts": {
+    "start": "node simple-server.js",
+    "dev": "node simple-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "cors": "^2.8.5"
+  }
+}

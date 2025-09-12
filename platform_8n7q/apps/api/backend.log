@@ -1,0 +1,220 @@
+
+> @platform874/api@1.0.0 dev
+> nest start --watch
+
+[2J[3J[H[[90m1:42:26 PM[0m] Starting compilation in watch mode...
+
+[[90m1:42:27 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +12ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDataModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCacheModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLeaderboardModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAdminModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWalletModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWizardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuraCardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHousesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuraModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSocialModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +105ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/challenge, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWalletController {/api/wallet}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/:address/info, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/info, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/runes, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/ordinals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWizardController {/api/wizard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/:address, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/me/profile, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/me/profile, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuraController {/api/aura}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura/score, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura/compute, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHousesController {/api/houses}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/summary, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/:house/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/distribution, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/preview-assignment, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLeaderboardController {/api/leaderboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSocialController {/api/social}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/auth, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/callback, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/link, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/links, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminController {/api/admin}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/admin/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/admin/config, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuraCardController {/api/aura-card}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura-card, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 59556  - [39m09/08/2025, 1:42:28 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +16ms[39m
+🚀 Platform 8 & 7/4 API Server running on port 3001
+[2J[3J[[[[90m1:55:21 PM[0m] File change detected. Starting incremental compilation...
+[[90m1:55:21 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +11ms[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +2ms[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +2ms[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDataModule dependencies initialized[39m[38;5;3m +0ms[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCacheModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLeaderboardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAdminModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWalletModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWizardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuraCardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHousesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuraModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSocialModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m[32m[Nest] 68958  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +106ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/challenge, GET} route[39m[38;5;3m +1ms[39m[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWalletController {/api/wallet}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/:address/info, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/info, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/runes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/ordinals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWizardController {/api/wizard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/:address, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/me/profile, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/me/profile, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuraController {/api/aura}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura/score, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura/compute, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHousesController {/api/houses}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/summary, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/:house/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/distribution, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/preview-assignment, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLeaderboardController {/api/leaderboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSocialController {/api/social}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/auth, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/callback, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/link, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/links, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminController {/api/admin}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/admin/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/admin/config, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuraCardController {/api/aura-card}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68942  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura-card, GET} route[39m[38;5;3m +0ms[39m[32m[Nest] 68958  - [39m09/08/2025, 1:55:21 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +16ms[39m
+🚀 Platform 8 & 7/4 API Server running on port 3001
+[2J[3J[H[[90m2:30:11 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m2:30:11 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDataModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCacheModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLeaderboardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAdminModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWalletModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWizardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuraCardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHousesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuraModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSocialModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +134ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/challenge, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWalletController {/api/wallet}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/:address/info, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/info, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/runes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wallet/me/ordinals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWizardController {/api/wizard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/:address, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/me/profile, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/wizard/me/profile, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuraController {/api/aura}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura/score, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura/compute, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHousesController {/api/houses}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/summary, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/:house/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/distribution, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/houses/preview-assignment, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLeaderboardController {/api/leaderboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSocialController {/api/social}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/auth, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/callback, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/twitter/link, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/social/links, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminController {/api/admin}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/admin/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/admin/config, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuraCardController {/api/aura-card}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/aura-card, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +18ms[39m
+[31m[Nest] 91921  - [39m09/08/2025, 2:30:11 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/kode/Development/platform_8n7q/apps/api/node_modules/@nestjs/platform-express/adapters/express-adapter.js:95:32)
+    at /Users/kode/Development/platform_8n7q/apps/api/node_modules/@nestjs/core/nest-application.js:183:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/kode/Development/platform_8n7q/apps/api/node_modules/@nestjs/core/nest-application.js:173:16)
+    at async bootstrap (/Users/kode/Development/platform_8n7q/apps/api/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.19.0
+ ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/kode/Development/platform_8n7q/apps/api/node_modules/@nestjs/platform-express/adapters/express-adapter.js:95:32)
+    at /Users/kode/Development/platform_8n7q/apps/api/node_modules/@nestjs/core/nest-application.js:183:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/kode/Development/platform_8n7q/apps/api/node_modules/@nestjs/core/nest-application.js:173:16)
+    at async bootstrap (/Users/kode/Development/platform_8n7q/apps/api/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.19.0
